@@ -15,7 +15,7 @@ const Map = () => {
 
       <GoogleMapReact
 
-        bootstrapURLKeys={{ key: "REMOVED_GOOGLE_KEY" }}
+        bootstrapURLKeys={{ key: process.env.REACT_APP_MAPS_KEY }}
         defaultCenter={coordinates}
         center={coordinates}
         defaultZoom={14}

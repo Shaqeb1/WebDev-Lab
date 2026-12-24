@@ -1,54 +1,37 @@
-🚀 Welcome to my GitHub repository! I'm a passionate Fullstack Web Developer with a strong foundation in Java and an ongoing journey to master Salesforce development. This README serves as an overview of my skills, projects, and learning path.
+# WebDev Lab
 
-## About Me
+A collection of independent web development exercises, from a single HTML page to React applications backed by Firebase. Each folder has its own dependencies and history. There is no root build.
 
-- 👨‍💻 Fullstack Web Developer
-- ☕ Java Enthusiast
-- 🌐 Salesforce Learner
-- 📧 Contact: contact@example.invalid
-- 🌐 Portfolio: .......
+## Choose a starting point
 
-## Skills
+| Goal | Example | First experiment |
+| --- | --- | --- |
+| Study responsive layout | [Omnifood](Projects/Portfolio-Projects/Omnifood) | Open index.html and compare the navigation at mobile and desktop widths. |
+| Explore a 3D scene | [Three.js basics](ThreeJS/basic) | Change one camera setting and compare the framing. |
+| Trace authentication and data | [My Money](React/my-money) | Follow an invented transaction from a React form to Firestore. |
+| Work with location data | [Traveller](Projects/API%20Projects/traveller) | Follow the initial coordinates into the map component. |
+| Study animation | [Web Animations](Web%20Animations) | Inspect a transition and consider how to support reduced motion. |
 
-### Programming Languages
+## Run a React example locally
 
-- Java
-- JavaScript
-- HTML/CSS
-- Apex
+Choose an isolated development environment. Some examples use older versions of Create React App and may need a compatible Node release. Review the package manifest and install scripts first.
 
-### Frontend Development
+~~~sh
+cd React/my-money
+cp .env.example .env.local
+# Fill in your disposable Firebase web project settings before starting.
+npm ci
+npm start
+~~~
 
-- React
+In PowerShell use Copy-Item .env.example .env.local. Enable the authentication provider and database required by the example. Use synthetic data and restrictive rules. Other examples have their own setup and may be incomplete.
 
-### Backend Development
+## Configuration and privacy
 
-- Spring Boot
-- Node.js
-- Express.js
+My Money, Cooking Ninja, both Dojo examples and Threads include blank Firebase templates. Traveller reads a browser-restricted Maps key. Values bundled into a browser app are visible to visitors. Keep privileged service credentials on a server. The fitness experiment includes a placeholder for local testing only. Use a server proxy before connecting a paid service. YelpCamp seeding uses an Unsplash access key supplied to the Node process and writes to a local database. Use a disposable database.
 
-### Database
+See [security guidance](SECURITY.md) and [contribution guidelines](CONTRIBUTING.md). If you have an older checkout, clone a fresh copy. Do not merge historical branches from before the privacy cleanup.
 
-- MySQL
-- PostgreSQL
-- MongoDB
+## Credits and reuse
 
-### Salesforce
-
-- Apex
-- Lightning Components
-- Salesforce APIs
-- Trailhead Badges: https://www.salesforce.com/trailblazer/shaqueb
-
-### Tools and Technologies
-
-- Git
-- Docker
-
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/shaqueb/
-
-Feel free to explore my projects and provide feedback. Let's connect and collaborate on exciting projects together! 🌟
-
+This archive mixes personal exercises, course material, examples and third-party assets. Retain the original notices and check the terms in each folder before reuse. No repository-wide license is granted for third-party material.

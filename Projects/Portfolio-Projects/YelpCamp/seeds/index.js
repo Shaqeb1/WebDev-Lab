@@ -24,7 +24,7 @@ async function seedImg() {
   try {
     const resp = await axios.get('https://api.unsplash.com/photos/random', {
       params: {
-        client_id: '',
+        client_id: process.env.UNSPLASH_ACCESS_KEY,
         collections: 1114848,
       },
     });

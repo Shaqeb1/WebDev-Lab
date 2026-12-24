@@ -75,3 +75,16 @@ typings/
 # FuseBox cache
 .fusebox/
 React/shop
+
+.env.*
+!.env.example
+.firebase/
+.firebaserc
+*.db
+*.db-journal
+*.pem
+*.p12
+*.key
+*service-account*.json
+**/__MACOSX/
+.DS_Store
